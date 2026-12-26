@@ -8,6 +8,10 @@ Coding with Morse Code.
 
 [![Development Note p.459](https://img.youtube.com/vi/DrNjxu971x8/0.jpg)](https://www.youtube.com/watch?v=DrNjxu971x8)
 
+### Dev Note p.473
+
+[![Development Note p.473](https://img.youtube.com/vi/FqDMcHAeTQo/0.jpg)](https://www.youtube.com/watch?v=FqDMcHAeTQo)
+
 # **Links(링크)**
 
 * [JkhTV YouTube(장경혁tv)](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw)
