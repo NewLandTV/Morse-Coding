@@ -2,6 +2,12 @@
 
 Coding with Morse Code.
 
+## Videos(영상)
+
+### Dev Note p.459
+
+[![Development Note p.459](https://img.youtube.com/vi/DrNjxu971x8/0.jpg)](https://www.youtube.com/watch?v=DrNjxu971x8)
+
 # **Links(링크)**
 
 * [JkhTV YouTube(장경혁tv)](https://www.youtube.com/channel/UC0lR1aYGgOhFioC3IsazUtw)
